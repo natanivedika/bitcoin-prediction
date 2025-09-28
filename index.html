@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bitcoin Price Prediction</title>
+    <link rel="stylesheet" href="style.css"/> 
+    <script src="https://cdn.jsdelivr.net/npm/regression@2.0.1/dist/regression.min.js"></script>
+</head>
+<body>
+    <!--top part of the website, includes title and current price of bitcoin-->
+    <div class="header">
+        <h1>Bitcoin Price Prediction</h1>
+        <span class="price-container"> <input type="text" id="currentPrice" readonly></span>
+    </div>
+
+    <!--include a line, break with a text, continue line after text-->
+    <div class="gradient-line"> 
+        <span class="cp-text-break"> Current Price </span>
+    </div>
+    
+    <!--main dashboard to store everything else-->
+    <div class="prediction-dashboard">
+        <!--in this DIV/dashboard, create other elements needed-->
+        <!--at the very end, create a final textbox that will show the predicted price-->
+        <div id="tmr-prediction">
+            <h4>Predicted value in the next 24 hours</h4>
+            <span class="prediction-container"><input type="text" id="tmrPrice" readonly></span>
+
+        </div>
+
+        <div id="week-prediction">
+            <h4>Predicted value for next week</h4>
+            <span class="prediction-container"><input type="text" id="weekPrice" readonly></span>
+        </div>
+        
+
+    </div>
+
+    
+    
+    
+
+
+    <script src="main.js"></script>
+</body>
+</html>

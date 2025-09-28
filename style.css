@@ -1,0 +1,101 @@
+/* define custom variables */
+:root {
+    --dark-green: #123524;
+    --medium-green: #3E7B27;
+    --light-green: #85A947;
+    --light-grey: #f2f4f5;
+    --main-font-size: 30px; 
+}
+
+body {
+    background-color: var(--light-grey);
+    color: var(--dark-green);
+    font-size: var(--main-font-size);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+/* CURRENT PRICE DASH*/
+.header {
+    display: run-in;
+    text-align: left;
+    margin-top: 40px;
+    /*border-bottom: 2px solid var(--dark-green);*/
+    
+}
+
+.price-container {
+    display: flex; /* allows centering content inside the box */
+    justify-content: center; /* horizontally center the text */
+    align-items: center; /* vertically center the text */
+    background-color: var(--light-green);
+    color: var(--dark-green);
+    width: 250px;
+    height: 80px;
+    border-radius: 4px;
+    
+    box-shadow: 0 4px 6px var(--dark-green);
+    overflow: hidden; /* overflowing content is clipped */
+
+    /* move the box relative to its surroundings i.e. right of the heading */
+    position: absolute;
+    transform: translate(900px, -115px);
+}
+
+#currentPrice {
+    display: flex; /* allows centering content inside the box */
+    justify-content: center; /* horizontally center the text */
+    align-items: center; /* vertically center the text */
+    text-align: center;
+    background-color: transparent;
+    border: none;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: var(--main-font-size);
+}
+
+.gradient-line {
+    height: 1vh;
+    width: 98.7vw;
+    background-image: linear-gradient(to right, var(--dark-green) 10%, var(--medium-green), var(--light-green), var(--light-grey));
+}
+
+.cp-text-break {
+    display: flex; /* allows centering content inside the box */
+    justify-content: center; /* horizontally center the text */
+    align-items: center; /* vertically center the text */
+    background-color: var(--light-grey);
+    color: var(--dark-green);
+    width: 250px;
+    height: 30px;
+
+    /* move the box relative to its surroundings i.e. right of the heading */
+    position: absolute;
+    transform: translate(900px, -14px);
+}
+
+/* PREDICTION DASHBOARD */
+
+.prediction-container {
+    justify-content: center;
+    align-items: center;
+    background-color: var(--light-green);
+    color: var(--dark-green);
+    width: 250px;
+    height: 80px;
+    border-radius: 4px;
+    
+    box-shadow: 0 4px 6px var(--dark-green);
+    overflow: hidden; /* overflowing content is clipped */
+}
+
+.prediction-container input {
+    background-color: transparent;
+    border: none;                 
+    text-align: center;    
+    font-size: 1.2rem;        
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    outline: none;                
+}
+
+
+
+
