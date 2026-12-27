@@ -27,5 +27,5 @@ No build tools, package managers, or backend servers are required.
     cd bitcoin-prediction
     ```
 2. Run locally:
-    Open `index.html` directly in your web browser (or serve it with a local static server such as VS Code's Live Server extension).
-    **Note:** Because this app uses CoinGecko's keyless public API, frequent page refreshes may occasionally hit rate limits, in which case fields will display `NaN` until the limit resets.
+    - Open `index.html` directly in your web browser (or serve it with a local static server such as VS Code's Live Server extension).
+    - **Note:** Because this app uses CoinGecko's keyless public API, frequent page refreshes may occasionally hit rate limits, in which case fields will display `NaN` until the limit resets.
