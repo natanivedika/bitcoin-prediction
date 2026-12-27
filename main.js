@@ -92,37 +92,3 @@ window.onload = () => {
     getCurrentPrice();
     predictPrices();
 }
-
-
-
-
-
-/*
-    Using regression.js, predict the price of bitcoin in the next 24 hours & the next 7 days
-*/
-// async function predictPrices() {
-//     try {
-//         const prices = await getHistoricalPrices();
-
-//         // format = [[0, price1], [1, price2]...]
-//         const formattedData = prices.map((entry, index) => [index, entry[1]]);
-
-//         const result = regression.linear(formattedData);
-//         const tomorrowIndex = formattedData.length; // index 30
-//         const tmrPrediction = result.predict(tomorrowIndex)[1];
-
-//         const weekPrediction = regression.linear(formattedData).predict(formattedData.length + 6)[1];
-
-//         // update value in html
-//         document.getElementById("tmrPrice").value = "$" + tmrPrediction.toFixed(2);
-//         document.getElementById("weekPrice").value = "$" + weekPrediction.toFixed(2);
-//     } catch (error) {
-//         console.error("Error predicting price: ", error);
-//         document.getElementById("tmrPrice").value = "NaN";
-//         document.getElementById("weekPrice").value = "NaN";
-//     }
-// }
-
-
-
-
