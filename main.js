@@ -69,10 +69,10 @@ async function predictPrices() {
         const formattedData = prices.map((entry, index) => [index, entry[1]]);
         const {m, b} = linearRegression(formattedData);
 
-
-        const tmrPrediction = predictLinear(m, b, formattedData.length); // predict day 30
+        const lastIndex = formattedData.length - 1;
+        const tmrPrediction = predictLinear(m, b, lastIndex + 24); // predict 24 hours ahead
         
-        const weekPrediction = predictLinear(m, b, formattedData.length + 6); // predict day 37
+        const weekPrediction = predictLinear(m, b, lastIndex + 168); // predict 7 days ahead
 
         // update value in html
         document.getElementById("tmrPrice").value = "$" + tmrPrediction.toFixed(2);
