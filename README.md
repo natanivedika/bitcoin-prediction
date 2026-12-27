@@ -16,3 +16,16 @@ A lightweight, client-side web application that fetches live Bitcoin price data 
      $$m = \frac{n\sum xy - \sum x \sum y}{n\sum x^2 - (\sum x)^2}, \quad b = \frac{\sum y - m\sum x}{n}$$
 3. **Price Prediction:**
     - Uses `predictLinear(m, b, x)` to project the trend forward for the 24-hour and 7-day horizons and populates the dashboard read-only fields (`currentPrice`, `tmrPrice`, and `weekPrice`).
+
+# Getting Started
+
+No build tools, package managers, or backend servers are required.
+
+1. Clone the repo:
+    ```
+    git clone [https://github.com/](https://github.com/)natanivedika/bitcoin-prediction.git
+    cd bitcoin-prediction
+    ```
+2. Run locally:
+    Open `index.html` directly in your web browser (or serve it with a local static server such as VS Code's Live Server extension).
+    **Note:** Because this app uses CoinGecko's keyless public API, frequent page refreshes may occasionally hit rate limits, in which case fields will display `NaN` until the limit resets.
